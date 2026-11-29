@@ -1,0 +1,17 @@
+B2.
+
+
+
+For H106, the program printed:
+
+Invalid reading for H106 - current reading is less than previous reading
+
+
+
+The dictionary has only 5 entries instead of 6 because H106 has a current reading (1470) 
+less than its previous reading (1500), so it raises a ValueError and gets skipped instead of being added.
+
+
+
+If the try-except block were removed, the program would crash with a ValueError at H106 and stop right there, 
+so any remaining houses after it and the final output (table, highest bill, and average bill) would not run.

@@ -1,0 +1,31 @@
+B1.
+
+
+
+The bill for H103 is Rs. 1932.12 (exact value is 1932.125) for 345 units (905 - 560).
+
+
+
+Breakdown:
+
+- First 100 units: 100 x 3.50 = Rs. 350.00
+
+- Next 100 units (101-200): 100 x 5.00 = Rs. 500.00
+
+- Remaining 145 units (201-400): 145 x 6.50 = Rs. 942.50
+
+- Above 400 units: 0 units = Rs. 0.00
+
+- Energy charge: 350 + 500 + 942.50 = Rs. 1792.50
+
+- Electricity duty (5% of 1792.50): Rs. 89.625
+
+- Fixed charge: Rs. 50.00
+
+- Total bill: 1792.50 + 89.625 + 50 = Rs. 1932.125 (Rs. 1932.12)
+
+
+
+If H103 had consumed 300 units, duty would not apply because duty is only added when units are greater than 300.
+
+The new bill is Rs. 1550.00 (Rs. 1500.00 energy charge + Rs. 50.00 fixed charge).
