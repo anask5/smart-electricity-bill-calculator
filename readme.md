@@ -1,12 +1,5 @@
 # Smart Electricity Bill Calculator (P5-Q01)
 
-End-Term Practical Examination submission for **Python Application Programming (CSU1162 / CSU1162P)** at Shoolini University.
-
-- **Student Name:** Anas Khan
-- **Registration ID:** GF202563066
-- **Group:** P5
-- **Question Set:** P5-Q01
-
 ## Problem Overview
 This program automates monthly electricity billing for a housing society in Solan using slab-wise HPSEB tariffs. It validates manual meter readings so invalid entries (where the current reading is less than the previous reading) are caught and skipped without crashing the program.
 
